@@ -1,27 +1,31 @@
-# Week 1: Python Basics
+# Week 2: Loops and Lists
 
-Week 1 assignment for the Python Programming Winter Internship (Yuva Intern).
+Yuva Intern assessment — **Submitted by:** Anurag Kalyan
 
-## Files
-- `calc.py` - Simple calculator: takes two numbers and an operator (+, -, *, /), prints the answer and shows an error message for division by zero or an invalid operator.
-- `marks.py` - Takes marks in 5 subjects (out of 100) and prints the total, percentage and grade (A, B, C, D or Fail).
-- `Week1_Python_Basics.ipynb` - Google Colab notebook with the explanation and both programs.
+Python programs on repeating work (loops) and storing many values (lists).
 
-## Grading scale
-| Percentage | Grade |
-|---|---|
-| 80 and above | A |
-| 60 to 79 | B |
-| 50 to 59 | C |
-| 40 to 49 | D |
-| Below 40 | Fail |
+## Programs
+
+| File | What it does |
+|------|--------------|
+| `task1_multiplication_table.py` | Prints the multiplication table (1 to 10) of any number the user enters, using a `for` loop. |
+| `task2_student_marks.py` | Stores the names and marks of 10 students in lists, then prints the topper, the lowest scorer, the class average and how many students scored above average. |
+| `task3_guess_the_number.py` | A "guess the number" game using a `while` loop and the `random` module. It says "too high" or "too low" and counts the tries. |
 
 ## How to run
+
+Make sure Python 3 is installed, then run any program from this folder:
+
 ```
-python calc.py
-python marks.py
+python task1_multiplication_table.py
+python task2_student_marks.py
+python task3_guess_the_number.py
 ```
-Or open the notebook in Google Colab and run each cell.
 
 ## Colab notebook
-https://colab.research.google.com/drive/1jay0knK4HFvwlExiNvs_EF2woehfNQ0b?usp=sharing
+
+https://colab.research.google.com/drive/105X_ZSqjnKt5CNemZCLFo1ERXRqalcZc?usp=sharing
+
+## Report
+
+`Week2_Loops_and_Lists.docx` has the code, output screenshots and the Colab link.
